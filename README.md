@@ -48,7 +48,7 @@ unhash
 
 # List Hashcat categories and browse a category
 unhash --help
-unhash --help password
+unhash --help fde
 
 # Extract a hash from a KeePass database
 unhash keepass MyDatabase.kdbx
